@@ -218,7 +218,7 @@ def seven_bit_decode(data: bytes) -> bytes:
 # ──────────────────────────────────────────────────────────────────────
 
 ELEKTRON_SYSEX_HEADER = bytes([0xF0, 0x00, 0x20, 0x3C])
-DIGITAKT_DEVICE_ID = 0x0A
+DIGITAKT_DEVICE_ID = 0x14
 PATTERN_KIT_RESPONSE = 0x50
 
 
